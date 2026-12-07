@@ -1,0 +1,16 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+int a,b,sum,sub,mul,div,mod;
+clrscr();
+printf("enter a and b values:");
+scanf("%d %d ",&a,&b);
+sum=a+b;
+sub=a-b;
+mul=a*b;
+div=a/b;
+mod=a%b;
+printf("Addition value:%d\n Subtraction value:%d\n multipilication value:%d\n  division value:%d\n remainder value:%d\n",sum,sub,mul,div,mod);
+getch();
+}
