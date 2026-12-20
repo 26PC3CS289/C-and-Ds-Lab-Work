@@ -1,0 +1,17 @@
+#include<stdio.h>
+#include<>stdlib.h>
+int main()
+{
+char str1[10], str2[10];
+printf("enter first character string:");
+gets(str1);
+printf("%d number od characters are in %s\n", strlen(str1,str2));
+printf("enter second string");
+gets(str2)
+strcat(str1,str2);
+printf("update value of str1,using concat is %s\n",str1);
+strcpy(str1,str2);
+printf("update value of str1 by copying is %s\n",str1));
+printf("\n%d", strcmp(str1,atr2));
+return 0;
+}
