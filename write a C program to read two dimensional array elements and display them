@@ -1,0 +1,28 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+int a[10][10], row, col, i, j;
+clrscr();
+printf("enter row and col count:");
+scanf("%d%d",&row,&col);
+printf("enter all array elements\n");
+for(i=0; i<row; i++)
+{
+ for(j=0; j<col; j++)
+ {
+  printf("enter a[%d][%d] value:",i,j);
+  scanf("%d", &a[i][j]);
+ }
+}
+ for(i=0; i<row; i++)
+ {
+  for(j=0; j<col; j++)
+  {
+   printf("%d",a[i][j]);
+  }
+  printf("\n");
+  getcch();
+  }
+}
+
