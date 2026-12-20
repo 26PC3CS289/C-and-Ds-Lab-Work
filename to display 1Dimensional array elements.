@@ -1,0 +1,15 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+int a[6], i, n;
+clrscr();
+printf("enter total number of array elements ");
+scanf("%d",&n);
+for(i=0; i<n; i++)
+scanf("%d",&a[i]);
+getch();
+printf("array elements are\n");
+for(i=0; i<n; i++)
+printf("\n a[%d]=%d", i, a[i]);
+}
