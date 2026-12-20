@@ -1,0 +1,20 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+int nt,i;
+clrscr();
+printf("enter number of terms:");
+scanf("%d",&nt);
+for(i=0;i<=nt;i++)
+printf("%d",fib(i));
+getch();
+}
+fib(int j)
+{
+  if(j<=1)
+  return j;
+  else
+  return fib(j-1)+fib(j-2);
+}
+  
